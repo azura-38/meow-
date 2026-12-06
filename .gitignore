@@ -1,0 +1,28 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/*/build
+/captures
+.externalNativeBuild
+.cxx
+*.apk
+*.aab
+
+# Keystore and signing files
+*.jks
+*.keystore
+/meowoirs-release-key
+meowoirs*.jks
+meowoirs*.keystore
+keystore.properties
+signing.properties
+secrets.properties
+*.key
+*.pem
+*.p12
+
+# OS generated
+Thumbs.db
